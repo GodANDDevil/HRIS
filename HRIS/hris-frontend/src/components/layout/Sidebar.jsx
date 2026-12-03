@@ -117,7 +117,7 @@ export default function Sidebar() {
           CH
         </div>
         <div>
-          <div className="font-sora font-bold text-[16px] text-ink">Chronos</div>
+          <div className="font-sora font-bold text-[16px] text-ink">HRIS</div>
           <div className="text-[11px] text-ink-mute -mt-0.5">
             {isAdmin ? 'Admin / HR Portal' : 'Employee Portal'}
           </div>

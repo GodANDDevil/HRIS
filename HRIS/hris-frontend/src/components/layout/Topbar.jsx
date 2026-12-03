@@ -32,7 +32,7 @@ export default function Topbar() {
   const matchedKey = Object.keys(PAGE_META).find(k => location.pathname === k)
     || Object.keys(PAGE_META).find(k => location.pathname.startsWith(k + '/'))
     || location.pathname;
-  const [title, sub] = PAGE_META[matchedKey] || ['Chronos', 'Welcome'];
+  const [title, sub] = PAGE_META[matchedKey] || ['HRIS', 'Welcome'];
 
   const isEmp = state.role === 'employee';
   const person = state.user;
