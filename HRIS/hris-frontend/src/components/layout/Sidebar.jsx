@@ -120,10 +120,10 @@ export default function Sidebar() {
       {/* Brand */}
       <div className="flex items-center gap-[10px] px-5 pt-5 pb-4">
         <div className="w-[34px] h-[34px] rounded-[10px] bg-gradient-to-br from-primary to-primary-700 flex items-center justify-center text-white font-sora font-bold text-[15px] flex-shrink-0">
-          CH
+          H
         </div>
         <div>
-          <div className="font-sora font-bold text-[16px] text-ink">Chronos</div>
+          <div className="font-sora font-bold text-[16px] text-ink">HRIS</div>
           <div className="text-[11px] text-ink-mute -mt-0.5">
             {isAdmin ? 'Admin / HR Portal' : 'Employee Portal'}
           </div>

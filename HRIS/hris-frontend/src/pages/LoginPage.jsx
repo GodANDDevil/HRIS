@@ -91,12 +91,12 @@ export default function LoginPage() {
               backdropFilter: 'blur(4px)',
             }}
           >
-            CH
+            H
           </div>
 
           <div>
             <div className="font-sora font-bold text-[18px] text-white">
-              Chronos
+              HRIS
             </div>
             <div className="text-[11.5px] text-white/80">
               Attendance &amp; Leave Platform
@@ -142,7 +142,7 @@ export default function LoginPage() {
         </div>
 
         <div className="text-[11.5px] text-white/65">
-          © 2026 Chronos Corp. All timestamps are system-generated.
+          © 2026 HRIS Corp. All timestamps are system-generated.
         </div>
       </div>
 
